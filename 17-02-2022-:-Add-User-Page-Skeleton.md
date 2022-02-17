@@ -1,0 +1,1 @@
+Today, we decided the user page skeleton and what UI designing and implementation we need was got finalized and started working on it.
