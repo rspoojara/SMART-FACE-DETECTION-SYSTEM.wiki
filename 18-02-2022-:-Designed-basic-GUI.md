@@ -1,0 +1,1 @@
+Today we discussed how our GUI looks and decided basic pattern of it. 
