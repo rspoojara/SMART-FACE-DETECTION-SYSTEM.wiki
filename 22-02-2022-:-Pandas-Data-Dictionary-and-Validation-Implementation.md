@@ -1,0 +1,1 @@
+We learned and worked on validation implementation as well as getting understanding of how the pandas data dictionary libraires are working inside the python. Database connectivity will be the next goal for the brushing up the memory. 
